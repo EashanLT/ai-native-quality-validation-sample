@@ -2,6 +2,6 @@ project_id: "01JY67SRDT26Q1J9ATA3CAEMV0"
 folder_id: "01M9E1FTDF742KB337S7HADYQB"
 assignee: 2752411
 configuration_id: 453440
-test_url: "https://eashanlt.github.io/ai-native-quality-validation-sample/"
+test_url: "https://ecommerce-playground.lambdatest.io/"
 scenario_limit: 2
 test_cases_per_scenario: 3
